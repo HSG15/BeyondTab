@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="BeyondTab">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22242f"/>
+      <stop offset=".5" stop-color="#13141c"/>
+      <stop offset="1" stop-color="#090a0e"/>
+    </linearGradient>
+    <radialGradient id="aura" cx=".5" cy=".36" r=".55">
+      <stop offset="0" stop-color="#8b7aff" stop-opacity=".46"/>
+      <stop offset=".5" stop-color="#5643cc" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#090a0e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".30"/>
+      <stop offset=".35" stop-color="#ffffff" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".03"/>
+    </linearGradient>
+    <linearGradient id="tabMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".65" stop-color="#e8ecf4"/>
+      <stop offset="1" stop-color="#bac3d4"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dcd6ff"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#7c6bff" flood-opacity=".36"/>
+    </filter>
+    <clipPath id="squircle">
+      <rect width="512" height="512" rx="115"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#squircle)">
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <rect width="512" height="512" fill="url(#aura)"/>
+
+    <g filter="url(#glow)">
+      <!-- Defining minimal Browser Tab silhouette curve -->
+      <path d="M 88 358 H 134 C 158 358 168 344 176 312 L 194 238 C 204 198 222 184 256 184 C 290 184 308 198 318 238 L 336 312 C 344 344 354 358 378 358 H 424"
+            fill="none" stroke="url(#tabMetal)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Soft frosted horizon pill underneath -->
+      <rect x="206" y="344" width="100" height="22" rx="11" fill="url(#tabMetal)" opacity=".32"/>
+      <!-- Crisp minimal 4-point spark rising inside/beyond the tab -->
+      <path d="M 256 218 C 259 252 271 264 304 267 C 271 270 259 282 256 316 C 253 282 241 270 208 267 C 241 264 253 252 256 218 Z"
+            fill="url(#spark)"/>
+    </g>
+  </g>
+
+  <rect x="1.5" y="1.5" width="509" height="509" rx="113.5" fill="none" stroke="url(#rim)" stroke-width="3"/>
+</svg>
